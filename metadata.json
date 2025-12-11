@@ -1,0 +1,5 @@
+{
+  "name": "CSV to Contact JSON Converter",
+  "description": "A professional tool to parse raw CSV data into structured JSON contact objects, automatically extracting names, phones, websites, and social media links.",
+  "requestFramePermissions": []
+}
